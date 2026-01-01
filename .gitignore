@@ -6,7 +6,6 @@
 # Cargo.lock
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -30,8 +29,6 @@ Thumbs.db
 *.log
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # Test coverage
@@ -91,3 +88,5 @@ target/*/
 # Temporary directories
 tmp/
 temp/
+config.bat
+node_modules
