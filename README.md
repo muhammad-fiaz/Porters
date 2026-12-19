@@ -17,7 +17,7 @@
 
 <p><em>A universal C/C++ project manager and build orchestrator with GitHub-integrated package publishing</em></p>
 
-** [Documentation](https://muhammad-fiaz.github.io/Porters/) | [Configurations](https://muhammad-fiaz.github.io/Porters/configuration.html) | [Quick Start](https://muhammad-fiaz.github.io/Porters/getting-started.html)**
+[Documentation](https://muhammad-fiaz.github.io/Porters/) | [Configurations](https://muhammad-fiaz.github.io/Porters/configuration.html) | [Quick Start](https://muhammad-fiaz.github.io/Porters/getting-started.html)
 
 </div>
 
