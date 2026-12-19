@@ -13,10 +13,11 @@
 <a href="https://github.com/muhammad-fiaz/porters"><img src="https://img.shields.io/github/license/muhammad-fiaz/porters" alt="License"></a>
 <a href="https://github.com/muhammad-fiaz/porters/actions"><img src="https://github.com/muhammad-fiaz/porters/workflows/CI/badge.svg" alt="CI"></a>
 <a href="https://github.com/muhammad-fiaz/porters/actions"><img src="https://github.com/muhammad-fiaz/porters/workflows/Release/badge.svg" alt="Release"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A universal C/C++ project manager and build orchestrator with GitHub-integrated package publishing</em></p>
 
-**📚 [Documentation](https://muhammad-fiaz.github.io/Porters/) | [Configurations](https://muhammad-fiaz.github.io/Porters/configuration.html) | [Quick Start](https://muhammad-fiaz.github.io/Porters/getting-started.html)**
+** [Documentation](https://muhammad-fiaz.github.io/Porters/) | [Configurations](https://muhammad-fiaz.github.io/Porters/configuration.html) | [Quick Start](https://muhammad-fiaz.github.io/Porters/getting-started.html)**
 
 </div>
 
@@ -25,57 +26,57 @@ Porters is a modern, production-ready project manager for C/C++ that simplifies 
 ---
 
 <details>
-<summary>✨ Features</summary>
+<summary> Features</summary>
 
 ### Core Functionality
-- 🚀 **Zero-Config Project Init** - Automatically detects existing C/C++ projects
-- ⚡ **Direct File Execution** - `porters execute file.c` compiles and runs instantly with automatic dependency resolution
-- 📦 **Unified Dependency Management** - Git (SSH/HTTPS), path, global/local support, and registry
-- 🔨 **14 Build System Support** - Auto-detect and seamlessly integrate with CMake, XMake, Meson, Make, Ninja, Autotools, SCons, Bazel, Buck2, Premake, QMake, Conan, vcpkg, or custom builds
-- 🎯 **Smart Project Scaffolding** - Interactive project creation with license selection
-- 🤖 **Smart Auto-Configuration** - Everything works automatically with optional manual overrides
-- 🔄 **Automatic Dependency Resolution** - Platform-aware with constraint checking
-- 📊 **Dependency Graph Visualization** - Understand your project dependencies
-- 🔒 **Lockfile Support** - Reproducible builds with `porters.lock`
-- 📤 **GitHub Publishing** - Automated package releases with artifacts
-- 📚 **Package Registry** - Search and install packages from the Porters registry
+- **Zero-Config Project Init** - Automatically detects existing C/C++ projects
+- **Direct File Execution** - `porters execute file.c` compiles and runs instantly with automatic dependency resolution
+- **Unified Dependency Management** - Git (SSH/HTTPS), path, global/local support, and registry
+- **14 Build System Support** - Auto-detect and seamlessly integrate with CMake, XMake, Meson, Make, Ninja, Autotools, SCons, Bazel, Buck2, Premake, QMake, Conan, vcpkg, or custom builds
+- **Smart Project Scaffolding** - Interactive project creation with license selection
+- **Smart Auto-Configuration** - Everything works automatically with optional manual overrides
+- **Automatic Dependency Resolution** - Platform-aware with constraint checking
+- **Dependency Graph Visualization** - Understand your project dependencies
+- **Lockfile Support** - Reproducible builds with `porters.lock`
+- **GitHub Publishing** - Automated package releases with artifacts
+- **Package Registry** - Search and install packages from the Porters registry
 
 ### Advanced Features
-- 🔌 **Extension System** - Create and publish custom extensions to crates.io
-- 🌍 **Global Package Installation** - Centralized dependency management in `~/.porters/`
-- 💾 **Global Dependency Cache** - Shared cache across all projects in `~/.porters/cache/`
-- 📂 **Isolated Virtual Environments** - Project-specific dependencies in `ports/` folder
-- 🔄 **Smart Sync** - `porters sync` with `--dev` and `--optional` flags
-- 🛠️ **Compiler Detection** - Auto-detect GCC, Clang, MSVC, LLVM, MinGW, Emscripten
-- 📝 **Build Scripts** - Pre/post build hooks for custom workflows
-- 🎛️ **Enhanced Configuration** - Build flags, include paths, linking options
-- 🆙 **Self-Updating** - Built-in update mechanism via GitHub releases
-- ✅ **Tool Version Requirements** - Specify minimum versions for compilers and build tools (like Python's requirements.txt)
-- 🔐 **Hash Verification** - SHA-256 checksums for all dependencies
-- 🔗 **Transitive Dependencies** - Automatic resolution of dependencies-of-dependencies
-- 🎨 **Custom Commands** - Define project-specific CLI commands in config
-- 📜 **Named Scripts** - Quick shortcuts for common tasks
-- 🌐 **Remote Registry Sync** - Automatically fetch package index from GitHub
-- ✈️ **Offline Mode** - Work without internet using cached dependencies
+- **Extension System** - Create and publish custom extensions to crates.io
+- **Global Package Installation** - Centralized dependency management in `~/.porters/`
+- **Global Dependency Cache** - Shared cache across all projects in `~/.porters/cache/`
+- **Isolated Virtual Environments** - Project-specific dependencies in `ports/` folder
+- **Smart Sync** - `porters sync` with `--dev` and `--optional` flags
+- **Compiler Detection** - Auto-detect GCC, Clang, MSVC, LLVM, MinGW, Emscripten
+- **Build Scripts** - Pre/post build hooks for custom workflows
+- **Enhanced Configuration** - Build flags, include paths, linking options
+- **Self-Updating** - Built-in update mechanism via GitHub releases
+- **Tool Version Requirements** - Specify minimum versions for compilers and build tools (like Python's requirements.txt)
+- **Hash Verification** - SHA-256 checksums for all dependencies
+- **Transitive Dependencies** - Automatic resolution of dependencies-of-dependencies
+- **Custom Commands** - Define project-specific CLI commands in config
+- **Named Scripts** - Quick shortcuts for common tasks
+- **Remote Registry Sync** - Automatically fetch package index from GitHub
+- **Offline Mode** - Work without internet using cached dependencies
 
 ### Extension Ecosystem
-- 📦 **Auto-Install Extensions** - Automatically install extensions from porters.toml
-- 🌐 **crates.io Marketplace** - Publish and discover extensions on crates.io
-- 🔧 **6 Lifecycle Hooks** - pre_build, post_build, pre_install, post_install, pre_sync, post_sync
-- 🎯 **User-Made Extensions** - Anyone can create and publish Porters extensions
-- 💡 **Template Generator** - `porters extension create` scaffolds extension projects
+- **Auto-Install Extensions** - Automatically install extensions from porters.toml
+- **crates.io Marketplace** - Publish and discover extensions on crates.io
+- **6 Lifecycle Hooks** - pre_build, post_build, pre_install, post_install, pre_sync, post_sync
+- **User-Made Extensions** - Anyone can create and publish Porters extensions
+- **Template Generator** - `porters extension create` scaffolds extension projects
 
 ### Production-Ready Features
-- 🌍 **Cross-Platform** - Windows, macOS, Linux support
-- 🔧 **Platform-Specific Dependencies** - Conditional dependency resolution
-- 📚 **Library & Application Projects** - Proper configuration for both types
-- ⚡ **Parallel Operations** - Async dependency downloads
-- 🎨 **Beautiful CLI** - Colored output with emoji indicators
-- 🔍 **Build Tool Detection** - Automatic checking and installation guidance
-- ⚠️ **Enhanced Error Handling** - Helpful messages with GitHub issue links
-- 🚨 **Version Validation** - Pre-build checks for tool version requirements
-- 📦 **Registry System** - Search, discover, and install curated C/C++ packages
-- 💻 **Global Configuration** - Centralized settings in `~/.porters/config.toml`
+- **Cross-Platform** - Windows, macOS, Linux support
+- **Platform-Specific Dependencies** - Conditional dependency resolution
+- **Library & Application Projects** - Proper configuration for both types
+- **Parallel Operations** - Async dependency downloads
+- **Beautiful CLI** - Colored output with emoji indicators
+- **Build Tool Detection** - Automatic checking and installation guidance
+- **Enhanced Error Handling** - Helpful messages with GitHub issue links
+- **Version Validation** - Pre-build checks for tool version requirements
+- **Registry System** - Search, discover, and install curated C/C++ packages
+- **Global Configuration** - Centralized settings in `~/.porters/config.toml`
 
 </details>
 
@@ -83,8 +84,7 @@ Porters is a modern, production-ready project manager for C/C++ that simplifies 
 
 ---
 
-
-<summary>📍 Prerequisites</summary>
+<summary> Prerequisites</summary>
 
 Before installing Porters, ensure you have the following tools installed:
 
@@ -97,7 +97,7 @@ Porters auto-detects and supports 14+ build systems. Install the ones you plan t
 
 #### Modern Build Systems
 - **[CMake](https://cmake.org/)** - Cross-platform build generator
-- **[XMake](https://xmake.io/)** - Lua-based modern build system  
+- **[XMake](https://xmake.io/)** - Lua-based modern build system
 - **[Meson](https://mesonbuild.com/)** - Fast, user-friendly build system
 - **[Bazel](https://bazel.build/)** - Google's scalable build system
 - **[Buck2](https://buck2.build/)** - Meta's fast build system
@@ -128,7 +128,7 @@ Porters auto-detects and supports 14+ build systems. Install the ones you plan t
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### Via Cargo (Recommended)
 > Note: You need to install Rust and Cargo first. See [Installation Guide](https://muhammad-fiaz.github.io/Porters/installation.html).
@@ -148,7 +148,7 @@ Install the latest development version directly from GitHub:
 cargo install --git https://github.com/muhammad-fiaz/Porters.git
 ```
 
-> ⚠️ **Note:** Nightly builds may contain unstable features and bugs. Use stable releases for production.
+> **Note:** Nightly builds may contain unstable features and bugs. Use stable releases for production.
 
 ### Manually Clone & Install
 
@@ -170,10 +170,10 @@ chmod +x install.sh
 ```
 
 The installer will:
-- ✅ Check Rust installation
-- ✅ Install Porters via cargo
-- ✅ **Automatically add to PATH** (with your permission)
-- ✅ Verify the installation
+- Check Rust installation
+- Install Porters via cargo
+- **Automatically add to PATH** (with your permission)
+- Verify the installation
 
 ### From Source
 ```bash
@@ -188,7 +188,7 @@ Download pre-built binaries from [GitHub Releases](https://github.com/muhammad-f
 
 **Note:** Porters will automatically check if cargo bin is in your PATH on first run and show setup instructions if needed.
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Create a New Project
 ```bash
@@ -217,15 +217,15 @@ porters execute main.cpp arg1 arg2
 ```
 
 **100% Automatic - Zero Configuration:**
-- ✅ **Any C/C++ File** - `.c`, `.cpp`, `.cxx`, `.cc`, `.c++`, `.cp`
-- ✅ **Compiler Auto-Detection** - Finds gcc/clang/g++/clang++  
-- ✅ **Dependency Resolution** - Reads `porters.toml` if present
-- ✅ **Include/Lib Paths** - Automatically injected from dependencies
-- ✅ **Works Standalone** - Execute files even outside a project
+- **Any C/C++ File** - `.c`, `.cpp`, `.cxx`, `.cc`, `.c++`, `.cp`
+- **Compiler Auto-Detection** - Finds gcc/clang/g++/clang++
+- **Dependency Resolution** - Reads `porters.toml` if present
+- **Include/Lib Paths** - Automatically injected from dependencies
+- **Works Standalone** - Execute files even outside a project
 
 See [Execute Guide](https://muhammad-fiaz.github.io/Porters/execute.html) for detailed documentation.
 
-## 📋 Commands
+## Commands
 
 ```bash
 porters create <name>         # Create new project
@@ -248,7 +248,7 @@ porters <custom-command>      # Run custom command from config
 ```
 
 <details>
-<summary>📝 Configuration Structure Example</summary>
+<summary> Configuration Structure Example</summary>
 
 ```toml
 [project]
@@ -279,9 +279,9 @@ vcpkg = "*"            # Any version of vcpkg
 
 # Extensions to auto-install from crates.io
 extensions = [
-    "porters-format",    # Code formatter extension
-    "porters-lint",      # Linting extension
-    "porters-doc"        # Documentation generator
+ "porters-format", # Code formatter extension
+ "porters-lint", # Linting extension
+ "porters-doc" # Documentation generator
 ]
 
 [dependencies]
@@ -347,7 +347,7 @@ cpp-compiler = "clang++"  # Default: auto-detect
 
 </details>
 
-## 🔌 Extension System
+## Extension System
 
 Create and use extensions for custom functionality:
 
@@ -371,7 +371,7 @@ porters extension create my-awesome-extension
 ```
 
 <details>
-<summary>🔌 Extension Example</summary>
+<summary> Extension Example</summary>
 
 ```toml
 # extension.toml
@@ -393,7 +393,7 @@ script = "scripts/format.sh"
 See the [Extension Guide](https://muhammad-fiaz.github.io/Porters/extensions.html) for details.
 
 <details>
-<summary>🔨 Supported Build Systems (17+)</summary>
+<summary> Supported Build Systems (17+)</summary>
 
 Porters **natively supports and executes** the following build systems with auto-detection:
 
@@ -431,7 +431,7 @@ Porters **natively supports and executes** the following build systems with auto
 
 </details>
 
-## 📦 Dependency Management
+## Dependency Management
 
 ### Global Installation
 
@@ -463,7 +463,7 @@ porters sync --optional   # Include optional dependencies
 porters lock  # Generate/update porters.lock
 ```
 
-## 🎯 Project Types
+## Project Types
 
 ### Application
 - Generates executable
@@ -475,7 +475,7 @@ porters lock  # Generate/update porters.lock
 - Proper include setup
 - CMake: `add_library()`
 
-## 🌍 Platform-Specific Dependencies
+## Platform-Specific Dependencies
 
 ```toml
 [dependencies]
@@ -483,7 +483,7 @@ winapi = { git = "...", platforms = ["windows"] }
 pthread = { version = "*", platforms = ["linux", "macos"] }
 ```
 
-## 📦 Publishing
+## Publishing
 
 ```bash
 export GITHUB_TOKEN=ghp_your_token
@@ -496,28 +496,28 @@ Creates GitHub release with:
 - Installation table
 - CHANGELOG integration
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md)
 
-## 📜 License
+## License
 
 This project is licensed under the Apache License 2.0 - see [LICENSE](LICENSE)
 
-## 📚 Documentation
+## Documentation
 
-- [📖 Complete Documentation](https://muhammad-fiaz.github.io/Porters/)
-- [🚀 Getting Started](https://muhammad-fiaz.github.io/Porters/getting-started.html)
-- [🔌 Extension Guide](https://muhammad-fiaz.github.io/Porters/extensions.html)
-- [📦 Dependency Management](https://muhammad-fiaz.github.io/Porters/dependencies.html)
-- [🔨 Build Systems](https://muhammad-fiaz.github.io/Porters/building.html)
-- [🛠️ Configuration Reference](https://muhammad-fiaz.github.io/Porters/configuration.html)
+- [ Complete Documentation](https://muhammad-fiaz.github.io/Porters/)
+- [ Getting Started](https://muhammad-fiaz.github.io/Porters/getting-started.html)
+- [ Extension Guide](https://muhammad-fiaz.github.io/Porters/extensions.html)
+- [ Dependency Management](https://muhammad-fiaz.github.io/Porters/dependencies.html)
+- [ Build Systems](https://muhammad-fiaz.github.io/Porters/building.html)
+- [ Configuration Reference](https://muhammad-fiaz.github.io/Porters/configuration.html)
 
-## 🐛 Issues & Support
+## Issues & Support
 
 if you found any issues please report them at [https://github.com/muhammad-fiaz/Porters/issues](https://github.com/muhammad-fiaz/Porters/issues)
 
-## 👤 Author
+## Author
 
 **Muhammad Fiaz**
 - Email: contact@muhammadfiaz.com
@@ -529,6 +529,10 @@ if you found any issues please report them at [https://github.com/muhammad-fiaz/
 
 [![Star History Chart](https://api.star-history.com/svg?repos=muhammad-fiaz/porters&type=Date&bg=transparent)](https://github.com/muhammad-fiaz/porters/)
 
-**⭐ Star the repository if you find porters useful!**
+** Star the repository if you find porters useful!**
 
 </div>
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
